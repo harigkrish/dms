@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 584 >>
+stream
+BT
+/F1 16 Tf
+50 760 Td
+(TAX INVOICE) Tj
+/F1 11 Tf
+0 -28 Td
+(Invoice Number: INV-2026-0042) Tj
+0 -20 Td
+(Invoice Date: 2026-12-30) Tj
+0 -20 Td
+(Due Date: 2027-01-29) Tj
+0 -20 Td
+(From: Acme Software Solutions Pvt Ltd) Tj
+0 -20 Td
+(Bill To: Sunrise Retail Corp) Tj
+0 -20 Td
+(Email: billing@acmesoftware.example) Tj
+0 -20 Td
+(Phone: +1 555-234-5678) Tj
+0 -20 Td
+(Purchase Order: PO-88412) Tj
+0 -20 Td
+(Payment Terms: Net 30) Tj
+0 -20 Td
+(Subtotal: $1,250.00) Tj
+0 -20 Td
+(Tax: $200.00) Tj
+0 -20 Td
+(Grand Total: $1,450.00) Tj
+0 -20 Td
+(Notes: Thank you for your business.) Tj
+0 -20 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Title (Sample Invoice INV-2026-0042) /Author (Acme Software Solutions) /Subject (Invoice Verification Sample) >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000876 00000 n 
+0000000946 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info 6 0 R >>
+startxref
+1078
+%%EOF

@@ -1,0 +1,16 @@
+# Java / Maven
+backend/target/
+backend/storage/
+*.log
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & IDE
+.env
+.idea/
+.vscode/
+*.iml
+.DS_Store
